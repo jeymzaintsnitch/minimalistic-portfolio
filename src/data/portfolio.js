@@ -29,7 +29,7 @@ export const profile = {
   github: 'https://github.com/jeymzaintsnitch',
   linkedin: 'https://www.linkedin.com/in/james-rolmer-catalan-9a70b7405/?isSelfProfile=true',
   resumeUrl: '/resume.pdf',
-  avatar: '/assets/aistudio/Studio_portrait_with_center-parted_curtain_hair_364bd15b.png',
+  avatar: '/assets/2X2-picture.png',
 }
 
 export function formatDocumentTitle(pageTitle) {
@@ -76,11 +76,11 @@ export const nowItems = [
     detail: 'learning Java and Spring Boot while building REST APIs.',
   },
   {
-    slug: 'gta-6',
-    label: 'waiting for',
-    detailPage: false,
-    topic: 'GTA 6 on PC',
-    detail: '(lol)',
+    slug: 'wishlist',
+    label: 'Wishlist ko po sa Manito-Manita',
+    detailPage: true,
+    topic: 'Wishlist ko is Samsung A06 LCD',
+    detail: '',
   },
 ]
 

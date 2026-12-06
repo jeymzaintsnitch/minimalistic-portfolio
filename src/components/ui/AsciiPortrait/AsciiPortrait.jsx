@@ -9,7 +9,7 @@ const ASCII_CHAR_RAMP = ' .,:;irsXA253hMHGS#9B&@'
  * supporting both dark and light modes.
  */
 export function AsciiPortrait({
-  src = '/assets/aistudio/Studio_portrait_with_center-parted_curtain_hair_364bd15b.png',
+  src = '/assets/2X2-picture.png',
   alt = 'Black and white ASCII portrait of James Catalan',
   theme = 'dark',
 }) {
