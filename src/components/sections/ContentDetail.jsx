@@ -21,7 +21,7 @@ export function ContentDetail({ section, slug }) {
   const headingRef = useRef(null)
   const collections = { projects, work: workExperience, hobbies, now: nowItems }
   const item = collections[section]?.find((entry) => (entry.slug || entry.id) === slug && entry.detailPage !== false && !entry.href && !entry.headingLink)
-  const title = item?.title || item?.role || 'Entry not found'
+  const title = item?.title || item?.role || item?.topic || 'Entry not found'
 
   useEffect(() => {
     headingRef.current?.focus({ preventScroll: true })
