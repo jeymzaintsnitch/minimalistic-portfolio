@@ -44,6 +44,7 @@ function App() {
   const [section, slug] = location.pathname.split('/').filter(Boolean)
   const page = section || 'about'
   const isDetail = Boolean(slug)
+  const hasFixedFooter = !isDetail && ['work', 'hobbies', 'projects'].includes(page)
   const [theme, setTheme] = useState(getInitialTheme)
 
   useEffect(() => {
@@ -114,7 +115,7 @@ function App() {
         onToggleTheme={toggleTheme}
       />
 
-      <main className="container portfolio-main-container" id="main-content">
+      <main className={`container portfolio-main-container${hasFixedFooter ? ' has-fixed-footer' : ''}`} id="main-content">
         <div key={location.pathname} className="page-view-enter">
           <Routes>
             <Route path="/" element={<About theme={theme} />} />
@@ -128,7 +129,7 @@ function App() {
           </Routes>
         </div>
 
-        <Footer page={page} isDetail={isDetail} />
+        <Footer page={page} isDetail={isDetail} fixed={hasFixedFooter} />
       </main>
     </div>
   )

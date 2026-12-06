@@ -71,8 +71,12 @@ body {
 
 .portfolio-main-container {
   flex: 1 0 auto;
-  padding-bottom: 7rem;
+  padding-bottom: 5rem;
   position: relative;
+}
+
+.portfolio-main-container.has-fixed-footer {
+  padding-bottom: 7rem;
 }
 
 h1,
@@ -433,14 +437,11 @@ pre,
 
 /* Minimalist Footer */
 .minimal-footer {
-  position: fixed;
-  z-index: 20;
-  inset-inline-start: 50%;
-  bottom: calc(1rem + env(safe-area-inset-bottom));
-  transform: translateX(-50%);
-  width: min(var(--section-copy-max), calc(100% - 2 * var(--container-padding)));
+  width: min(100%, var(--section-copy-max));
+  max-width: none;
+  margin-top: var(--page-footer-gap);
+  margin-inline: auto;
   padding-top: var(--page-footer-padding);
-  background: var(--color-bg);
   border-top: var(--line-thin) dashed var(--color-border);
   display: flex;
   justify-content: space-between;
@@ -452,6 +453,17 @@ pre,
   line-height: 1.65;
   text-transform: lowercase;
   color: var(--color-text-faint);
+}
+
+.minimal-footer.is-fixed {
+  position: fixed;
+  z-index: 20;
+  inset-inline-start: 50%;
+  bottom: calc(1rem + env(safe-area-inset-bottom));
+  transform: translateX(-50%);
+  width: min(var(--section-copy-max), calc(100% - 2 * var(--container-padding)));
+  margin: 0;
+  background: var(--color-bg);
 }
 
 .minimal-footer a {

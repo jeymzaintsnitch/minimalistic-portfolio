@@ -5,12 +5,12 @@ const SECTION_LABELS = {
   projects: 'projects',
 }
 
-export function Footer({ page, isDetail }) {
+export function Footer({ page, isDetail, fixed = false }) {
   const sectionLabel = SECTION_LABELS[page] || 'about'
   const sectionHref = page === 'now' ? '/' : `/${page}`
 
   return (
-    <footer className="minimal-footer">
+    <footer className={`minimal-footer${fixed ? ' is-fixed' : ''}`}>
       {isDetail ? (
         <Link to={sectionHref}>← {page === 'now' ? sectionLabel : `all ${sectionLabel}`}</Link>
       ) : (
