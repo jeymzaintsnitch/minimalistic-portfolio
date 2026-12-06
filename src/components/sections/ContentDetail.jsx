@@ -34,6 +34,7 @@ export function ContentDetail({ section, slug }) {
       {!item ? <p>This entry does not exist. Return to the list to choose another.</p> : (
         <>
           {(item.company || item.period || item.year) && <p className="content-meta">{[item.company, item.period || item.year].filter(Boolean).join(' · ')}</p>}
+          {item.publishedAt && <p className="content-meta"><time dateTime={item.publishedAt}>{new Intl.DateTimeFormat('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' }).format(new Date(item.publishedAt))}</time></p>}
           {item.updatedAt && <p className="content-meta">Updated {item.updatedAt}</p>}
           {(item.description || item.detail) && <p className="content-summary">{item.description || item.detail}</p>}
           {item.contribution && <p>{item.contribution}</p>}

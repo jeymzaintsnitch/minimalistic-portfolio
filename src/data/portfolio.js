@@ -79,6 +79,7 @@ export const nowItems = [
   slug: 'wishlist',
   label: 'Wishlist ko po sa Manito-Manita',
   detailPage: true,
+  publishedAt: '2026-12-06',
   topic: 'Wishlist ko is Samsung A06 LCD', // heading
   detail: 'Maikling description.',
   body: [
