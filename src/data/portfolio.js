@@ -3,7 +3,7 @@
 
 export const profile = {
   fullName: 'James Rolmer V. Catalan',
-  heroLabel: "pup taguig '27",
+  heroLabel: "pup ce '27",
   bio: [
     { text: 'Currently taking a Diploma in Information Technology at the ' },
     {
