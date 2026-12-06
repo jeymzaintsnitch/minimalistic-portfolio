@@ -76,12 +76,17 @@ export const nowItems = [
     detail: 'learning Java and Spring Boot while building REST APIs.',
   },
   {
-    slug: 'wishlist',
-    label: 'Wishlist ko po sa Manito-Manita',
-    detailPage: true,
-    topic: 'Wishlist ko is Samsung A06 LCD',
-    detail: '',
-  },
+  slug: 'wishlist',
+  label: 'Wishlist ko po sa Manito-Manita',
+  detailPage: true,
+  topic: 'Wishlist ko is Samsung A06 LCD', // heading
+  detail: 'Maikling description.',
+  body: [
+    'Unang paragraph ng page.',
+    { type: 'heading', text: 'Bakit ito?' },
+    { type: 'paragraph', text: 'Dagdag na paliwanag.' },
+  ],
+},
 ]
 
 export const dostPhotos = [
