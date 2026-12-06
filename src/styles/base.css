@@ -71,7 +71,7 @@ body {
 
 .portfolio-main-container {
   flex: 1 0 auto;
-  padding-bottom: 5rem;
+  padding-bottom: 7rem;
   position: relative;
 }
 
@@ -433,11 +433,14 @@ pre,
 
 /* Minimalist Footer */
 .minimal-footer {
-  width: min(100%, var(--section-copy-max));
-  max-width: none;
-  margin-top: var(--page-footer-gap);
-  margin-inline: auto;
+  position: fixed;
+  z-index: 20;
+  inset-inline-start: 50%;
+  bottom: calc(1rem + env(safe-area-inset-bottom));
+  transform: translateX(-50%);
+  width: min(var(--section-copy-max), calc(100% - 2 * var(--container-padding)));
   padding-top: var(--page-footer-padding);
+  background: var(--color-bg);
   border-top: var(--line-thin) dashed var(--color-border);
   display: flex;
   justify-content: space-between;
