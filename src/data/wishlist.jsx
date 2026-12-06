@@ -46,7 +46,7 @@ export function WishlistBody() {
           <p>Option 1 : A06 5G NO FRAME(AAA)</p>
           <p>Option 2 : A06 5G NO FRAME(ORIG) ₱502 kung kaya huhu😭😭</p>
           <p>
-            Link: <strong><a href="https://s.shopee.ph/5fqt0LdykS">Samsung A06 5G LCD</a></strong>
+            Link: <strong><a href="https://s.shopee.ph/5fqt0LdykS" target="_blank" rel="noopener noreferrer">Samsung A06 5G LCD</a></strong>
           </p>
         </li>
         <li>
@@ -58,7 +58,7 @@ export function WishlistBody() {
             maxHeight={270}
           />
           <p>
-            Link: <strong><a href="https://s.shopee.ph/5fqt01MccU">GSM Redmi 13C Battery</a></strong>
+            Link: <strong><a href="https://s.shopee.ph/5fqt01MccU" target="_blank" rel="noopener noreferrer">GSM Redmi 13C Battery</a></strong>
           </p>
         </li>
       </ol>
@@ -74,7 +74,7 @@ export function WishlistBody() {
             maxHeight={300}
           />
           <p>
-            Link: <strong><a href="https://mobile.yangkeduo.com/goods2.html?ps=J2TCH11Eqs">SmailWolf M3 Pro White Mouse</a></strong>
+            Link: <strong><a href="https://mobile.yangkeduo.com/goods2.html?ps=J2TCH11Eqs" target="_blank" rel="noopener noreferrer">SmailWolf M3 Pro White Mouse</a></strong>
           </p>
         </li>
       </ol>

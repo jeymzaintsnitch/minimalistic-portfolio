@@ -76,7 +76,7 @@ body {
 }
 
 .portfolio-main-container.has-fixed-footer {
-  padding-bottom: 7rem;
+  padding-bottom: calc(8rem + env(safe-area-inset-bottom));
 }
 
 h1,
@@ -458,12 +458,25 @@ pre,
 .minimal-footer.is-fixed {
   position: fixed;
   z-index: 20;
+  inset-inline: 0;
+  bottom: 0;
+  width: 100%;
+  margin: 0;
+  padding: var(--page-footer-padding)
+    max(var(--container-padding), calc((100% - var(--section-copy-max)) / 2))
+    calc(1rem + env(safe-area-inset-bottom));
+  border-top: 0;
+  background: var(--color-bg);
+}
+
+.minimal-footer.is-fixed::before {
+  content: '';
+  position: absolute;
+  top: 0;
   inset-inline-start: 50%;
-  bottom: calc(1rem + env(safe-area-inset-bottom));
   transform: translateX(-50%);
   width: min(var(--section-copy-max), calc(100% - 2 * var(--container-padding)));
-  margin: 0;
-  background: var(--color-bg);
+  border-top: var(--line-thin) dashed var(--color-border);
 }
 
 .minimal-footer a {
