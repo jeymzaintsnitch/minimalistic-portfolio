@@ -19,6 +19,10 @@
   margin-inline-start: var(--content-indent);
 }
 
+.about-hero-copy > .about-name-group {
+  margin-inline-start: 0;
+}
+
 .about-name-group {
   display: flex;
   flex-direction: column;
