@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import projects from '@/data/projects.json'
-import { formatDocumentTitle, hobbies, nowItems, nowUpdatedAt, workExperience } from '@/data/portfolio'
+import { formatDocumentTitle, hobbies, nowItems, workExperience } from '@/data/portfolio'
 import './ContentDetail.css'
 
 function ContentImage({ image }) {
@@ -34,7 +34,7 @@ export function ContentDetail({ section, slug }) {
       {!item ? <p>This entry does not exist. Return to the list to choose another.</p> : (
         <>
           {(item.company || item.period || item.year) && <p className="content-meta">{[item.company, item.period || item.year].filter(Boolean).join(' · ')}</p>}
-          {(item.updatedAt || (section === 'now' && nowUpdatedAt)) && <p className="content-meta">Updated {item.updatedAt || nowUpdatedAt}</p>}
+          {item.updatedAt && <p className="content-meta">Updated {item.updatedAt}</p>}
           {(item.description || item.detail) && <p className="content-summary">{item.description || item.detail}</p>}
           {item.contribution && <p>{item.contribution}</p>}
           {item.note && <p>{item.note}</p>}
