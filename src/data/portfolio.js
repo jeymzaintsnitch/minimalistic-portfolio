@@ -77,11 +77,11 @@ export const nowItems = [
   },
   {
   slug: 'wishlist',
-  label: 'Wishlist ko po sa Manito-Manita',
+  label: 'My Wishlist',
   detailPage: true,
   publishedAt: '2026-12-06',
-  topic: 'Wishlist ko is Samsung A06 LCD', // heading
-  detail: 'Maikling description.',
+  topic: 'Click to see my list wishlist ', 
+  detail: 'Listahan ng mga wishlist pref ko is pinduoduo/shopee.',
   body: [
     'Unang paragraph ng page.',
     { type: 'heading', text: 'Bakit ito?' },
