@@ -1,5 +1,4 @@
-// Single source of truth for James Catalan's portfolio
-// Minimalist, content-first, and straightforward
+import { WishlistBody } from './wishlist'
 
 export const profile = {
   fullName: 'James Rolmer V. Catalan',
@@ -76,16 +75,12 @@ export const nowItems = [
     detail: 'learning Java and Spring Boot while building REST APIs.',
   },
   {
-  slug: 'wishlist',
-  label: 'My Wishlist',
-  detailPage: true,
-  publishedAt: '2026-12-06',
-  topic: 'Click to see my list wishlist ', 
-  body: [
-    { type: 'heading', text: 'Unang paragraph ng page.' },
-    { type: 'heading', text: 'Bakit ito?' },
-    { type: 'paragraph', text: 'Dagdag na paliwanag.' },
-  ],
+    slug: 'wishlist',
+    label: 'My Wishlist',
+    detailPage: true,
+    publishedAt: '2026-12-06',
+    topic: 'Click to see my list wishlist ',
+    Body: WishlistBody,
   },
 ]
 

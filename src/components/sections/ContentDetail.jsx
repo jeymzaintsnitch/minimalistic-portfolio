@@ -22,6 +22,7 @@ export function ContentDetail({ section, slug }) {
   const collections = { projects, work: workExperience, hobbies, now: nowItems }
   const item = collections[section]?.find((entry) => (entry.slug || entry.id) === slug && entry.detailPage !== false && !entry.href && !entry.headingLink)
   const title = item?.title || item?.role || item?.topic || 'Entry not found'
+  const Body = item?.Body
 
   useEffect(() => {
     headingRef.current?.focus({ preventScroll: true })
@@ -41,6 +42,7 @@ export function ContentDetail({ section, slug }) {
           {item.note && <p>{item.note}</p>}
           {item.highlights?.length > 0 && <ul>{item.highlights.map((text, index) => <li key={index}>{text}</li>)}</ul>}
           <div className="content-body">
+            {Body && <Body />}
             {item.body?.map((block, index) => {
               if (typeof block === 'string') return <p key={index}>{block}</p>
               if (block.type === 'heading') return <h2 key={index}>{block.text}</h2>
