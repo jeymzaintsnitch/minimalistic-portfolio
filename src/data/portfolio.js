@@ -81,12 +81,11 @@ export const nowItems = [
   detailPage: true,
   publishedAt: '2026-12-06',
   topic: 'Click to see my list wishlist ', 
-  detail: 'Listahan ng mga wishlist pref ko is pinduoduo/shopee.',
+  detail: '<h3><p>Listahan ng mga wishlist pref ko is pinduoduo/shopee<h3>',
   body: [
     'Unang paragraph ng page.',
     { type: 'heading', text: 'Bakit ito?' },
     { type: 'paragraph', text: 'Dagdag na paliwanag.' },
-  ],
 },
 ]
 
