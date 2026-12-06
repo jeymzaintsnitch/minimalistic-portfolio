@@ -371,8 +371,21 @@
     gap: 1.5rem;
   }
 
+  .about-hero-copy {
+    text-align: center;
+  }
+
+  .about-hero-copy > * {
+    margin-inline-start: 0;
+  }
+
+  .about-actions,
+  .about-social-inline {
+    justify-content: center;
+  }
+
   .about-portrait-wrap {
-    justify-content: flex-start;
+    justify-content: center;
   }
 
   .about-portrait-figure {
