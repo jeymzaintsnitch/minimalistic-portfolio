@@ -29,7 +29,7 @@ export function ContentDetail({ section, slug }) {
   }, [title, slug])
 
     return (
-    <article className="content-detail">
+    <article className={`content-detail${section === 'now' ? ' content-detail--now' : ''}`}>
       <h1 ref={headingRef} tabIndex={-1}>{title}</h1>
       {!item ? <p>This entry does not exist. Return to the list to choose another.</p> : (
         <>
