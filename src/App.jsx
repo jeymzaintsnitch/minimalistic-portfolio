@@ -44,7 +44,7 @@ function App() {
   const [section, slug] = location.pathname.split('/').filter(Boolean)
   const page = section || 'about'
   const isDetail = Boolean(slug)
-  const hasFixedFooter = isDetail || ['work', 'hobbies', 'projects'].includes(page)
+  const hasFixedFooter = (isDetail && !(page === 'now' && slug === 'wishlist')) || ['work', 'hobbies', 'projects'].includes(page)
   const [theme, setTheme] = useState(getInitialTheme)
 
   useEffect(() => {
