@@ -3,11 +3,39 @@
     "id": "ictrack-inventory-system",
     "detailPage": true,
     "title": "ICTrack Inventory System",
-    "description": "An inventory system used at DOST-MIMAROPA.",
-    "technologies": ["Laravel", "MySQL"],
-    "contribution": "Improved the existing system during my internship at DOST-MIMAROPA.",
+    "description": "ICTrack is an existing inventory system used at DOST-MIMAROPA. I worked on improving it during my IT internship.",
+    "technologies": [
+      "Laravel",
+      "MySQL"
+    ],
+    "contribution": "Role: IT intern at DOST-MIMAROPA, July to October 2026.",
     "year": "",
-    "body": [],
+    "body": [
+      {
+        "type": "heading",
+        "text": "Project context"
+      },
+      {
+        "type": "paragraph",
+        "text": "ICTrack supports the organization’s inventory work. I joined an existing project rather than building a separate inventory system from scratch."
+      },
+      {
+        "type": "heading",
+        "text": "My contribution"
+      },
+      {
+        "type": "paragraph",
+        "text": "I contributed improvements to ICTrack while providing technical support across departments during the internship."
+      },
+      {
+        "type": "heading",
+        "text": "Technology"
+      },
+      {
+        "type": "paragraph",
+        "text": "The existing system uses Laravel and MySQL."
+      }
+    ],
     "images": [],
     "link": null
   },
@@ -16,7 +44,12 @@
     "detailPage": false,
     "title": "Parking Deterrence System",
     "description": "An AI-assisted system that detects vehicles in restricted zones and records parking incidents in a staff dashboard.",
-    "technologies": ["Python", "YOLOv8", "Laravel", "MySQL"],
+    "technologies": [
+      "Python",
+      "YOLOv8",
+      "Laravel",
+      "MySQL"
+    ],
     "year": "",
     "body": [],
     "images": [],
@@ -27,7 +60,10 @@
     "detailPage": false,
     "title": "MesaTrack",
     "description": "A go-to mobile app connecting PUP-Taguig students with small businesses around the campus.",
-    "technologies": ["Kotlin", "Flutter"],
+    "technologies": [
+      "Kotlin",
+      "Flutter"
+    ],
     "year": "",
     "body": [],
     "images": [],
@@ -38,7 +74,10 @@
     "detailPage": false,
     "title": "Video Store System",
     "description": "A video rental store system for managing movies, physical tape inventory, rentals, returns, and reports.",
-    "technologies": ["Laravel", "MySQL"],
+    "technologies": [
+      "Laravel",
+      "MySQL"
+    ],
     "year": "",
     "body": [],
     "images": [],
